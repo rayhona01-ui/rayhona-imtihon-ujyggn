@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="rayhona"/>
+        <attribute name="authors" value="Xiva IT Park"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-16 02:07:42 "/>
+        <attribute name="created" value="WGl2YSBJVCBQYXJrO1dJTi1KT0ZJTVEyTTZCTTsyMDI2LTEyLTE2OyIwMTo0NjowNiAiOzMyODA="/>
+        <attribute name="edited" value="WGl2YSBJVCBQYXJrO1dJTi1KT0ZJTVEyTTZCTTsyMDI2LTEyLTE2OyIwMjowNzo0MiAiOzI7MzM4Nw=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b, S, P" type="Integer" array="False" size=""/>
+            <output expression="&quot;a ni kiriting&quot;" newline="True"/>
+            <input variable="a"/>
+            <output expression="&quot;b ni kiriting&quot;" newline="True"/>
+            <input variable="b"/>
+            <assign variable="S" expression="a*b"/>
+            <assign variable="P" expression="2*(a+b)"/>
+            <output expression="&quot;Yuza:&quot;&amp;S" newline="True"/>
+            <output expression="&quot;Perimetr:&quot;&amp;P" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

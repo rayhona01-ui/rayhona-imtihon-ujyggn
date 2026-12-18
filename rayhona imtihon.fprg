@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="rayhona imtihon"/>
+        <attribute name="authors" value="Xiva IT Park"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-18 02:00:47 "/>
+        <attribute name="created" value="WGl2YSBJVCBQYXJrO1dJTi1KT0ZJTVEyTTZCTTsyMDI2LTEyLTE4OyIwMTo1ODowNiAiOzMyODU="/>
+        <attribute name="edited" value="WGl2YSBJVCBQYXJrO1dJTi1KT0ZJTVEyTTZCTTsyMDI2LTEyLTE4OyIwMjowMDo0NyAiOzE7MzM4Ng=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a" type="Integer" array="False" size=""/>
+            <output expression="&quot;sonni kiriting&quot;" newline="True"/>
+            <input variable="a"/>
+            <if expression="a%2==0">
+                <then>
+                    <output expression="&quot;bu juft son&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;bu toq son&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
